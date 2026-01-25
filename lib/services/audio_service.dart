@@ -11,7 +11,7 @@ class AudioService {
       await _player.stop();
       await _player.play(AssetSource('sounds/$fileName'));
     } catch (e) {
-      print(" خطأ في تشغيل الصوت: $e");
+      print(" قم باصلاح هناك خطأ في تشغيل الصوت: $e");
     }
   }
 
